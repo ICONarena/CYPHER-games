@@ -1,0 +1,6 @@
+{
+  "name": "CYPHER Arena",
+  "description": "A premium, modern full-stack gaming marketplace with seamless game discovery, digital delivery keys, wishlist, reviews, live support, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
